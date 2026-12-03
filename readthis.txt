@@ -1,0 +1,2 @@
+javac --add-modules jdk.httpserver -d out src\SplitSmart.java src\SplitSmartWebServer.java
+java --add-modules jdk.httpserver -cp out SplitSmartWebServer
